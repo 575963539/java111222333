@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>SYSTEM_LOG | DEADLINE</title>
+    <style>
+        body {
+            background: #0a0a0a;
+            color: #00ff41;
+            font-family: 'Courier New', monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+        .container {
+            background: rgba(20, 20, 20, 0.8);
+            padding: 40px;
+            border: 1px solid #00ff41;
+            box-shadow: 0 0 20px rgba(0, 255, 65, 0.2);
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+        h1 { font-size: 1.5rem; letter-spacing: 5px; margin-bottom: 30px; }
+        input {
+            background: transparent;
+            border: 1px solid #00ff41;
+            color: #00ff41;
+            padding: 10px;
+            margin-bottom: 20px;
+            outline: none;
+            width: 100%;
+        }
+        button {
+            background: #00ff41;
+            color: #000;
+            border: none;
+            padding: 10px 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        button:hover {
+            box-shadow: 0 0 15px #00ff41;
+            transform: scale(1.05);
+        }
+        .status { font-size: 0.8rem; margin-top: 20px; opacity: 0.6; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>[ INITIALIZE_DEADLINE ]</h1>
+    <form action="/check" method="get">
+        <input type="datetime-local" name="time" required>
+        <br>
+        <button type="submit">EXECUTE_MONITOR</button>
+    </form>
+    <div class="status">SYSTEM_STATUS: STABLE_WAITING...</div>
+</div>
+</body>
+</html>

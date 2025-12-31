@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>QA_Project_Management_Tool</title>
+    <style>
+        body { background: #f4f7f6; font-family: "Segoe UI", Arial, sans-serif; color: #333; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .box { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); width: 350px; }
+        h2 { font-size: 18px; color: #2c3e50; border-left: 4px solid #3498db; padding-left: 10px; margin-bottom: 20px; }
+        label { display: block; font-size: 12px; color: #7f8c8d; margin-bottom: 5px; }
+        input { width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; }
+        button { width: 100%; background: #3498db; color: white; border: none; padding: 12px; border-radius: 4px; cursor: pointer; font-weight: bold; }
+        button:hover { background: #2980b9; }
+        .note { font-size: 11px; color: #95a5a6; margin-top: 15px; text-align: center; }
+    </style>
+</head>
+<body>
+<div class="box">
+    <h2>自动化工期评估插件</h2>
+    <form action="/calculate" method="get">
+        <label>任务起始时间</label>
+        <input type="datetime-local" name="startTime" required>
+
+        <label>预计执行工时 (Hours)</label>
+        <input type="number" name="hoursToAdd" placeholder="例如: 48" required>
+
+        <button type="submit">生成截止日期报告</button>
+    </form>
+    <div class="note">ID: SYSTEM-001 | 仅供内部测试使用</div>
+</div>
+</body>
+</html>

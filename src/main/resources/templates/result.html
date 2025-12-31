@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>CALCULATION_REPORT</title>
+    <style>
+        body { background: #f4f7f6; font-family: "Segoe UI", sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .report-card { background: white; padding: 40px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); width: 450px; border-top: 5px solid #2ecc71; }
+        .label { color: #7f8c8d; font-size: 13px; text-transform: uppercase; margin-top: 20px; }
+        .value { color: #2c3e50; font-size: 22px; font-weight: bold; margin-bottom: 5px; }
+        .highlight { color: #2ecc71; }
+        .back-link { display: inline-block; margin-top: 30px; color: #3498db; text-decoration: none; font-size: 14px; }
+    </style>
+</head>
+<body>
+<div class="report-card">
+    <div style="font-size: 14px; color: #95a5a6;">SYSTEM REPORT: TIME_CALCULATION</div>
+
+    <div class="label">起始时间</div>
+    <div class="value" th:text="${start}">2023-10-01 12:00</div>
+
+    <div class="label">增加工期</div>
+    <div class="value"><span class="highlight" th:text="${added}">48</span> Hours</div>
+
+    <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
+
+    <div class="label">预估截止日期 (Deadline)</div>
+    <div class="value" style="color: #e74c3c;" th:text="${result}">2023-10-03 12:00</div>
+
+    <a href="/index" class="back-link">← 返回重新计算</a>
+</div>
+</body>
+</html>
