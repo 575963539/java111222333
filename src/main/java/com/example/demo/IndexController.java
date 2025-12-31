@@ -94,7 +94,7 @@ public class IndexController {
             model.addAttribute("result", result);
 
             return "result"; // 确保你 templates 文件夹下有 result.html
-
+//11
         } catch (Exception e) {
             System.out.println("计算出错: " + e.getMessage());
             return "redirect:/index";
